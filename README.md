@@ -1,6 +1,6 @@
 # Breast Ultrasound Classifier API
 
-![CI](https://github.com/<your-username>/breast-ultrasound-api/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/CatiiYii/breast-ultrasound-api/actions/workflows/ci.yml/badge.svg)
 
 End-to-end ML-Ops demo: train a ResNet18 on breast ultrasound images, serve it with **FastAPI**,
 package it with **Docker**, and test/build it automatically with **GitHub Actions**.
