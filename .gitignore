@@ -1,0 +1,6 @@
+.venv/
+breastcancer/
+data/
+__pycache__/
+*.pyc
+.pytest_cache/

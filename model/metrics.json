@@ -1,0 +1,6 @@
+{
+  "test_accuracy": 0.9038,
+  "test_auc": 0.9229,
+  "best_val_auc": 0.9758,
+  "epochs": 10
+}
